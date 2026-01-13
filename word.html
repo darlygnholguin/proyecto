@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Microsoft Word | Proyecto Ofimática</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+:root{
+  --bg:#eef2ff;
+  --panel:#ffffff;
+  --ink:#1f2937;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --accent2:#38bdf8;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:Inter,Segoe UI,sans-serif;
+  background:linear-gradient(180deg,#e9edff,#f7f9ff);
+  color:var(--ink);
+}
+
+/* ===== HEADER ===== */
+header{
+  background:#ffffff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+header h1{
+  font-size:16px;
+  font-weight:600;
+}
+
+nav a{
+  margin-left:24px;
+  text-decoration:none;
+  color:var(--muted);
+  font-weight:500;
+}
+nav a:hover{color:var(--accent)}
+
+/* ===== BANNER ===== */
+.banner{
+  margin:40px;
+  height:440px;
+  border-radius:36px;
+  position:relative;
+  overflow:hidden;
+}
+
+.banner-bg{
+  position:absolute;
+  inset:-20%;
+  background:linear-gradient(120deg,#dbeafe,#e0e7ff,#f0f9ff);
+  animation:moveBg 18s linear infinite;
+}
+
+@keyframes moveBg{
+  from{transform:translateX(0)}
+  to{transform:translateX(-25%)}
+}
+
+.banner-overlay{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at top right,rgba(56,189,248,.35),transparent 55%),
+    linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.95));
+}
+
+.banner-inner{
+  position:relative;
+  z-index:2;
+  height:100%;
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  align-items:center;
+  padding:70px;
+  gap:50px;
+}
+
+.banner-text h2{
+  font-size:54px;
+  font-weight:300;
+  margin-bottom:20px;
+}
+
+.banner-text p{
+  font-size:20px;
+  line-height:1.7;
+  color:var(--muted);
+}
+
+/* ===== IMAGEN BANNER ===== */
+.banner-img{
+  height:280px;
+  border-radius:26px;
+  background:transparent;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 25px 55px rgba(0,0,0,.15);
+  animation:float 6s ease-in-out infinite;
+  overflow:hidden;
+}
+
+.banner-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-16px)}
+}
+
+/* ===== SECCIONES ===== */
+.section{
+  max-width:1150px;
+  margin:120px auto;
+  padding:0 50px;
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:60px;
+  align-items:center;
+}
+
+.section.reverse{
+  grid-template-columns:420px 1fr;
+}
+
+/* ===== TEXTO ===== */
+.text h3{
+  font-size:30px;
+  margin-bottom:16px;
+  color:var(--accent);
+}
+
+.text p{
+  font-size:18px;
+  line-height:1.8;
+  color:var(--muted);
+}
+
+/* ===== IMÁGENES CONTENIDO ===== */
+.image-box{
+  height:260px;
+  border-radius:24px;
+  background:transparent;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 20px 45px rgba(0,0,0,.12);
+  animation:float 7s ease-in-out infinite;
+  overflow:hidden;
+}
+
+.image-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* ===== FINAL ===== */
+.final{
+  max-width:900px;
+  margin:140px auto;
+  padding:70px;
+  border-radius:34px;
+  background:linear-gradient(135deg,#e0e7ff,#f0f9ff);
+  text-align:center;
+}
+
+.final h4{
+  font-size:28px;
+  color:var(--accent);
+  margin-bottom:18px;
+}
+
+.final p{
+  font-size:18px;
+  line-height:1.8;
+  color:var(--muted);
+}
+
+footer{
+  text-align:center;
+  padding:70px 0;
+  color:#64748b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Proyecto Ofimática</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="excel.html">Excel</a>
+    <a href="word.html">Word</a>
+    <a href="powerpoint.html">PowerPoint</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<!-- ===== BANNER ===== -->
+<section class="banner">
+  <div class="banner-bg"></div>
+  <div class="banner-overlay"></div>
+
+  <div class="banner-inner">
+    <div class="banner-text">
+      <h2>Microsoft Word</h2>
+      <p>
+        Crea documentos claros, bien estructurados
+        y presentados de forma profesional.
+      </p>
+    </div>
+
+    <!-- CAMBIA SOLO EL NOMBRE DEL ARCHIVO -->
+    <div class="banner-img">
+      <img src="Gemini_Generated_Image_bn1cs1bn1cs1bn1c.png" alt="Microsoft Word">
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTENIDO ===== -->
+<section class="section">
+  <div class="text">
+    <h3>¿Qué es Microsoft Word?</h3>
+    <p>
+      Microsoft Word es un procesador de texto que permite redactar,
+      editar y dar formato a documentos académicos y profesionales,
+      facilitando la comunicación escrita clara y ordenada.
+    </p>
+  </div>
+
+  <div class="image-box">
+    <img src="Gemini_Generated_Image_fql6ffql6ffql6ff.png" alt="Documento Word">
+  </div>
+</section>
+
+<section class="section reverse">
+  <div class="image-box">
+    <img src="Gemini_Generated_Image_xpdrloxpdrloxpdr.png" alt="Herramientas Word">
+  </div>
+
+  <div class="text">
+    <h3>Importancia educativa</h3>
+    <p>
+      Word ayuda a los estudiantes a estructurar ideas,
+      aplicar normas de presentación y mejorar la calidad
+      de sus trabajos escritos.
+    </p>
+  </div>
+</section>
+
+<section class="final">
+  <h4>Word como herramienta fundamental</h4>
+  <p>
+    El dominio de Microsoft Word fortalece la comunicación escrita
+    y prepara a los estudiantes para el entorno académico
+    y profesional moderno.
+  </p>
+</section>
+
+<footer>
+  Proyecto Ofimática — Microsoft Word
+</footer>
+
+</body>
+</html>
